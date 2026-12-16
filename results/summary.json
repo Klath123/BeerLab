@@ -1,0 +1,296 @@
+{
+  "meta": {
+    "top_pypi_last_update": "2026-12-01 06:58:41",
+    "top": 300
+  },
+  "packages": 300,
+  "scored": 240,
+  "dropped": {
+    "no Scorecard on deps.dev": 47,
+    "no GitHub source repo": 13
+  },
+  "dates": {
+    "deps_dev_dates": {
+      "2026-08-24": 240
+    },
+    "with_api_result": 218,
+    "api_newer_than_deps_dev": 217,
+    "cross_5_threshold_between_sources": 23
+  },
+  "bands": [
+    {
+      "group": "< 5",
+      "packages": 83,
+      "with_advisory_after": 3,
+      "share_pct": 3.6,
+      "ci95": [
+        1.2,
+        10.1
+      ]
+    },
+    {
+      "group": "5 to < 7",
+      "packages": 91,
+      "with_advisory_after": 14,
+      "share_pct": 15.4,
+      "ci95": [
+        9.4,
+        24.2
+      ]
+    },
+    {
+      "group": ">= 7",
+      "packages": 66,
+      "with_advisory_after": 9,
+      "share_pct": 13.6,
+      "ci95": [
+        7.3,
+        23.9
+      ]
+    }
+  ],
+  "weak_vs_rest": {
+    "weak": [
+      3,
+      83
+    ],
+    "rest": [
+      23,
+      157
+    ],
+    "fisher_one_sided_p_fewer": 0.0055
+  },
+  "history_bands": [
+    {
+      "group": "< 5",
+      "with_advisory_before": 13,
+      "packages": 83
+    },
+    {
+      "group": "5 to < 7",
+      "with_advisory_before": 38,
+      "packages": 91
+    },
+    {
+      "group": ">= 7",
+      "with_advisory_before": 23,
+      "packages": 66
+    }
+  ],
+  "by_popularity": [
+    {
+      "stratum": "rank 1-100",
+      "weak": "1/15",
+      "rest": "10/60"
+    },
+    {
+      "stratum": "rank 101-200",
+      "weak": "2/32",
+      "rest": "7/49"
+    },
+    {
+      "stratum": "rank 201-300",
+      "weak": "0/36",
+      "rest": "6/48"
+    }
+  ],
+  "cmh_popularity": {
+    "chi2": 4.82,
+    "p_two_sided": 0.0282,
+    "mh_odds_ratio_weak": 0.24
+  },
+  "security_policy": [
+    {
+      "group": "has security policy",
+      "packages": 123,
+      "with_advisory_after": 21,
+      "share_pct": 17.1,
+      "ci95": [
+        11.4,
+        24.7
+      ]
+    },
+    {
+      "group": "no security policy",
+      "packages": 117,
+      "with_advisory_after": 5,
+      "share_pct": 4.3,
+      "ci95": [
+        1.8,
+        9.6
+      ]
+    }
+  ],
+  "cmh_security_policy": {
+    "chi2": 1.63,
+    "p_two_sided": 0.2013,
+    "mh_odds_ratio_weak": 0.35,
+    "strata": [
+      "weak 1/18 vs rest 20/105",
+      "weak 2/65 vs rest 3/52"
+    ]
+  },
+  "per_check": [
+    {
+      "check": "Maintained",
+      "low": {
+        "group": "low",
+        "packages": 80,
+        "with_advisory_after": 3,
+        "share_pct": 3.8,
+        "ci95": [
+          1.3,
+          10.5
+        ]
+      },
+      "high": {
+        "group": "high",
+        "packages": 160,
+        "with_advisory_after": 23,
+        "share_pct": 14.4,
+        "ci95": [
+          9.8,
+          20.6
+        ]
+      }
+    },
+    {
+      "check": "Code-Review",
+      "low": {
+        "group": "low",
+        "packages": 120,
+        "with_advisory_after": 17,
+        "share_pct": 14.2,
+        "ci95": [
+          9.0,
+          21.5
+        ]
+      },
+      "high": {
+        "group": "high",
+        "packages": 117,
+        "with_advisory_after": 9,
+        "share_pct": 7.7,
+        "ci95": [
+          4.1,
+          14.0
+        ]
+      }
+    },
+    {
+      "check": "Security-Policy",
+      "low": {
+        "group": "low",
+        "packages": 94,
+        "with_advisory_after": 4,
+        "share_pct": 4.3,
+        "ci95": [
+          1.7,
+          10.4
+        ]
+      },
+      "high": {
+        "group": "high",
+        "packages": 146,
+        "with_advisory_after": 22,
+        "share_pct": 15.1,
+        "ci95": [
+          10.2,
+          21.8
+        ]
+      }
+    },
+    {
+      "check": "Branch-Protection",
+      "low": {
+        "group": "low",
+        "packages": 120,
+        "with_advisory_after": 12,
+        "share_pct": 10.0,
+        "ci95": [
+          5.8,
+          16.7
+        ]
+      },
+      "high": {
+        "group": "high",
+        "packages": 15,
+        "with_advisory_after": 4,
+        "share_pct": 26.7,
+        "ci95": [
+          10.9,
+          52.0
+        ]
+      }
+    },
+    {
+      "check": "Signed-Releases",
+      "low": {
+        "group": "low",
+        "packages": 46,
+        "with_advisory_after": 6,
+        "share_pct": 13.0,
+        "ci95": [
+          6.1,
+          25.7
+        ]
+      },
+      "high": {
+        "group": "high",
+        "packages": 16,
+        "with_advisory_after": 2,
+        "share_pct": 12.5,
+        "ci95": [
+          3.5,
+          36.0
+        ]
+      }
+    },
+    {
+      "check": "Fuzzing",
+      "low": {
+        "group": "low",
+        "packages": 119,
+        "with_advisory_after": 8,
+        "share_pct": 6.7,
+        "ci95": [
+          3.4,
+          12.7
+        ]
+      },
+      "high": {
+        "group": "high",
+        "packages": 121,
+        "with_advisory_after": 18,
+        "share_pct": 14.9,
+        "ci95": [
+          9.6,
+          22.3
+        ]
+      }
+    },
+    {
+      "check": "SAST",
+      "low": {
+        "group": "low",
+        "packages": 179,
+        "with_advisory_after": 16,
+        "share_pct": 8.9,
+        "ci95": [
+          5.6,
+          14.0
+        ]
+      },
+      "high": {
+        "group": "high",
+        "packages": 61,
+        "with_advisory_after": 10,
+        "share_pct": 16.4,
+        "ci95": [
+          9.2,
+          27.6
+        ]
+      }
+    }
+  ]
+}
